@@ -1,0 +1,6 @@
+# Log files
+*.log
+
+# Windows
+Thumbs.db
+desktop.ini
